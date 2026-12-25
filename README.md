@@ -54,7 +54,7 @@ The dataset includes information related to:
 - Discount information.
 - Order status.
 
-**Data Source:** [View Raw Dataset (CSV)](PASTE_RAW_CSV_GITHUB_URL)
+**Data Source:** [View Raw Dataset (CSV)](https://github.com/anuragdwi811/E-Commerce-Sales-Data-Cleaning-Exploratory-Analysis/blob/main/ecom_sales_dataset.csv)
 
 The CSV file is loaded directly into Pandas using its GitHub raw URL.
 

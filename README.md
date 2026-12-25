@@ -4,7 +4,7 @@
 
 A Python-based e-commerce analytics project focused on data cleaning, exploratory data analysis (EDA), KPI analysis, sales trends, regional performance, product and category analysis, and business insights.
 
-The project uses Pandas for data preparation and analysis, Matplotlib for data visualization, and a publicly accessible GitHub CSV file as the direct data source. This allows users to execute the analysis script on their own systems without manually downloading the dataset.
+The project uses Pandas for data preparation and analysis, Matplotlib for visualization, and a GitHub-hosted CSV dataset loaded directly into Python.
 
 ---
 
@@ -12,20 +12,27 @@ The project uses Pandas for data preparation and analysis, Matplotlib for data v
 
 The objective of this project is to transform raw e-commerce sales data into meaningful business insights through Python-based data analysis.
 
-The analysis follows a structured workflow:
+**Analysis Period:** 2023–2025 (January–October 2025)
 
-**GitHub CSV Data Source → Pandas Data Loading → Data Cleaning → Exploratory Data Analysis → KPI Analysis → Business Insights & Recommendations**
+**Project Workflow:**
+
+GitHub CSV Dataset → Pandas Data Loading → Data Cleaning → Exploratory Data Analysis → KPI Analysis → Business Insights & Recommendations
 
 ### Project Deliverables
 
-- Raw e-commerce sales dataset in CSV format.
-- Python script covering data loading, cleaning and analysis.
-- Direct CSV data integration from GitHub.
+- Raw e-commerce sales dataset (CSV).
+- Python Jupyter Notebook for data cleaning and analysis.
 - Exploratory Data Analysis (EDA).
-- Sales and business KPI analysis.
-- Regional, category and product performance analysis.
-- Monthly, quarterly and yearly sales trend analysis.
-- Business Insights & Recommendations PDF.
+- Business KPI calculations and sales analysis.
+- Business Insights & Recommendations (PDF).
+
+### Project Files
+
+| File | Description |
+|---|---|
+| [Python Analysis Notebook](Ecommerce%20Sales%20Project.ipynb) | Complete Python analysis |
+| [Raw Dataset (CSV)](ecom_sales_dataset.csv) | Original e-commerce sales data |
+| [Business Insights & Recommendations (PDF)](Business%20Insights%20%26%20Recommendations.pdf) | Business findings and recommendations |
 
 ---
 
@@ -34,10 +41,10 @@ The analysis follows a structured workflow:
 | Tool | Purpose |
 |---|---|
 | Python | Data analysis and processing |
-| Pandas | Data loading, cleaning, transformation and analysis |
+| Pandas | Data cleaning, transformation and analysis |
 | Matplotlib | Data visualization |
+| Jupyter Notebook | Interactive Python analysis |
 | GitHub | Dataset hosting and project version control |
-| CSV | Raw data storage format |
 
 ---
 
@@ -45,7 +52,7 @@ The analysis follows a structured workflow:
 
 The project uses an e-commerce sales dataset containing transaction-level information.
 
-The dataset includes information related to:
+Key data fields include:
 
 - Order details and order dates.
 - Customer and geographical information.
@@ -54,59 +61,30 @@ The dataset includes information related to:
 - Discount information.
 - Order status.
 
-**Data Source:** [View Raw Dataset (CSV)](https://github.com/anuragdwi811/E-Commerce-Sales-Data-Cleaning-Exploratory-Analysis/blob/main/ecom_sales_dataset.csv)
+**Dataset:** [View Raw CSV Dataset](https://raw.githubusercontent.com/anuragdwi811/E-Commerce-Sales-Data-Cleaning-Exploratory-Analysis/main/ecom_sales_dataset.csv)
 
-The CSV file is loaded directly into Pandas using its GitHub raw URL.
-
----
-
-## 4. Data Loading & Reproducibility
-
-One important implementation in this project is direct CSV integration from GitHub.
-
-Instead of requiring users to download the dataset manually, Pandas reads the raw CSV file directly from its public GitHub URL.
-
-```python
-import pandas as pd
-
-# Load CSV directly from GitHub
-url = "PASTE_RAW_CSV_GITHUB_URL"
-
-df = pd.read_csv(url)
-
-# Preview dataset
-print(df.head())
-
-# Check dataset dimensions
-print(df.shape)
-```
-
-This makes the project easier to reproduce and allows other users to run the analysis script using their own systems.
-
-**Note:** An active internet connection and the required Python libraries are needed to execute the script.
+The dataset is loaded directly from GitHub using Pandas, eliminating the need for manual dataset downloads.
 
 ---
 
-## 5. Data Cleaning & Preparation
+## 4. Data Cleaning & Preparation
 
-The raw dataset was processed to improve data quality and prepare it for analysis.
-
-Key activities include:
+Key data preparation activities include:
 
 - Loading and inspecting raw sales data.
 - Checking dataset dimensions and data types.
-- Handling duplicate records.
-- Standardizing and cleaning data fields.
+- Identifying and handling duplicate records.
 - Handling missing and inconsistent values.
+- Standardizing data fields.
 - Converting columns into appropriate data types.
 - Creating calculated fields for sales analysis.
-- Preparing the cleaned dataset for exploratory analysis.
+- Preparing data for exploratory analysis.
 
 ---
 
-## 6. Exploratory Data Analysis & Business KPIs
+## 5. Exploratory Data Analysis & Business KPIs
 
-The analysis focuses on understanding sales performance through multiple business dimensions.
+The analysis evaluates e-commerce sales performance across multiple business dimensions.
 
 ### Key Performance Indicators
 
@@ -121,95 +99,91 @@ The analysis focuses on understanding sales performance through multiple busines
 
 | Analysis | Business Objective |
 |---|---|
-| Overall Sales Analysis | Understand overall revenue performance |
+| Overall Sales Analysis | Evaluate overall revenue performance |
 | State-wise Analysis | Identify major geographical markets |
-| Category-wise Analysis | Evaluate category revenue contribution |
+| Category-wise Analysis | Understand category revenue contribution |
 | Product Analysis | Identify top-performing products |
-| Order Status Analysis | Understand order fulfilment performance |
+| Order Status Analysis | Evaluate order fulfilment performance |
 | Monthly Sales Analysis | Identify monthly sales trends |
 | Quarterly Sales Analysis | Evaluate quarterly performance |
-| Yearly Sales Analysis | Understand long-term revenue trends |
+| Yearly Sales Analysis | Understand annual sales trends |
 
 ---
 
-## 7. Business Insights & Recommendations
+## 6. Business Insights & Recommendations
 
 The analysis identified several important business findings:
 
-- Revenue increased significantly during 2025 compared with the same period in 2024.
+- Revenue increased significantly in 2025 compared with the same period in 2024.
 - Maharashtra, Karnataka and New Delhi were the major revenue-contributing states.
-- Laptops, Smartphones and Electronics accounted for approximately 88.65% of total revenue.
+- Laptops, Smartphones and Electronics contributed approximately 88.65% of total revenue.
 - Premium laptops and smartphones featured among the top revenue-generating products.
 - Approximately 91.81% of orders were marked as Delivered.
 - July 2025 recorded the highest monthly sales.
 - Q3 2025 recorded the highest quarterly sales among the analyzed quarters.
 
-Based on these findings, business recommendations were developed around revenue growth, regional performance, category diversification, product availability, order fulfilment and discount optimization.
+Recommendations focus on revenue growth, regional performance, category diversification, product availability, order fulfilment and discount optimization.
 
-**Detailed Report:** [View Business Insights & Recommendations (PDF)](PASTE_PDF_GITHUB_URL)
-
----
-
-## 8. How to Run This Project
-
-Follow these steps to execute the project on your local system.
-
-**Step 1: Clone the repository**
-
-```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-```
-
-**Step 2: Navigate to the project directory**
-
-```bash
-cd ecommerce-sales-data-cleaning-exploratory-analysis
-```
-
-**Step 3: Install required libraries**
-
-```bash
-pip install pandas matplotlib
-```
-
-**Step 4: Run the Python script**
-
-```bash
-python YOUR_PYTHON_FILE.py
-```
-
-The script will load the CSV dataset directly from GitHub and execute the data cleaning and analysis workflow.
-
-No manual dataset download is required.
+**Detailed Report:** [Business Insights & Recommendations (PDF)](Business%20Insights%20%26%20Recommendations.pdf)
 
 ---
 
-## 9. Project Structure
+## 7. How to Run This Project
+
+### Prerequisites
+
+- Python 3.x
+- Jupyter Notebook
+- Internet connection
+
+### Step 1: Clone the Repository
+
+```bash
+git clone https://github.com/anuragdwi811/E-Commerce-Sales-Data-Cleaning-Exploratory-Analysis.git
+```
+
+### Step 2: Navigate to the Project Directory
+
+```bash
+cd E-Commerce-Sales-Data-Cleaning-Exploratory-Analysis
+```
+
+### Step 3: Install Required Libraries
+
+```bash
+pip install pandas matplotlib notebook
+```
+
+### Step 4: Launch Jupyter Notebook
+
+```bash
+jupyter notebook
+```
+
+Open `Ecommerce Sales Project.ipynb` and run the notebook cells.
+
+**Note:** The notebook loads the CSV dataset directly from GitHub using `pd.read_csv()`. An active internet connection is required. Manual dataset downloading is not necessary.
+
+---
+
+## 8. Project Structure
 
 ```text
 E-Commerce-Sales-Data-Cleaning-Exploratory-Analysis/
 │
-├── data/
-│   └── ecommerce_sales.csv
-│
-├── python/
-│   └── ecommerce_sales_analysis.py
-│
-├── reports/
-│   └── Business_Insights_Recommendations.pdf
-│
+├── Business Insights & Recommendations.pdf
+├── Ecommerce Sales Project.ipynb
+├── ecom_sales_dataset.csv
 └── README.md
 ```
 
-*Folder and file names should match the actual repository structure.*
-
 ---
 
-## 10. Key Takeaways
+## 9. Key Takeaways
 
-This project demonstrates an end-to-end Python-based data analysis workflow, covering raw data inspection, data cleaning, preparation, exploratory analysis, KPI calculation, visualization and business interpretation.
+This project demonstrates a practical Python-based data analysis workflow, covering data cleaning, preparation, exploratory analysis, KPI calculation, sales performance evaluation and business interpretation.
 
-It also demonstrates how publicly hosted GitHub datasets can be integrated directly into Pandas to make analytical scripts easier to reproduce and execute across different systems.
+It also demonstrates direct integration of publicly hosted GitHub CSV data into Pandas, making the analysis easier to reproduce and execute on different systems.
 
 ---
 
